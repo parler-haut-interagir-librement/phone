@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/phone` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.3-alpha - 2026-12-26
+
+### Changed
+
+- The numbering plans are those of libphonenumber v9.0.44: 22 countries change, among them Benin, whose eight-digit
+  numbers are no longer valid, and Ecuador, whose mobile numbers in 930 to 932 now are.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Fixed
+
+- `MetadataImporter` refuses metadata that is XML but holds no territory, with `InvalidMetadata`: it removed every
+  numbering plan. The plans already imported stay, with their release in `data/VERSION`.
 
 ## 0.1.2-alpha - 2026-11-25
 
